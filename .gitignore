@@ -1,0 +1,6 @@
+*.pth
+*.h5
+*.pkl
+data/
+models/
+venv/
